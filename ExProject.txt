@@ -1,0 +1,3 @@
+Description of the exhebition project : its title is "smart RFID door lock", simply its a component that reads the RFID tag or card (key) and sends its data (UID) to
+the microcontroller which is in our case is the Arduino Uno,Arduino compares the scanned UID with the authorized UID ,if its a match door will unlock by changing the angle of the
+servo; if not,it's going to stay locked  
