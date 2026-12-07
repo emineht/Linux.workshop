@@ -5,7 +5,6 @@ Git, programming and electronics.
 
 ## Contents
 
-- Programming exercises
 - Linux commands
 - C programming
 - Electronics projects
