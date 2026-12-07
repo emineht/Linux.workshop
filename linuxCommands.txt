@@ -1,0 +1,69 @@
+Essentials :
+1-pwd
+2-ls
+3-cd
+4-mkdir
+5-touch
+6-cp
+7-mv
+8-rm
+9-cat
+10-nano
+11-grep
+12-find
+13-chmod
+14-ps
+15-sudo
+
+|    Command    |    Meaning    | 
+|
+| `pwd`       | Show current directory     |
+| `ls`        | List files and directories |
+| `ls -l`     | Detailed list              |
+| `ls -a`     | Show hidden files          |
+| `cd folder` | Enter a directory          |
+| `cd ..`     | Go back one directory      |
+| `cd ~`      | Go to home directory       |
+| `cd /`      | Go to root directory       |
+| 
+| `touch file.txt` | Create an empty file                |
+| `mkdir folder`   | Create a directory                  |
+| `rmdir folder`   | Remove an empty directory           |
+| `rm file.txt`    | Delete a file                       |
+| `rm -r folder`   | Delete a directory and its contents |
+| `cp file1 file2` | Copy a file                         |
+| `mv file1 file2` | Move or rename a file               |
+| `cat file.txt`   | Display file contents               |
+| `nano file.txt`  | Open a file in Nano editor          |
+| 
+| `head file.txt`           | Display first 10 lines             |
+| `tail file.txt`           | Display last 10 lines              |
+| `less file.txt`           | Read a file page by page           |
+| `grep "word" file.txt`    | Search for a word                  |
+| `find . -name "file.txt"` | Find a file                        |
+| `wc file.txt`             | Count lines, words and characters  |
+| `sort file.txt`           | Sort lines alphabetically          |
+| `uniq file.txt`           | Remove consecutive duplicate lines |
+|
+| `uname -a` | Display system information                |
+| `whoami`   | Show current username                     |
+| `who`      | Show logged-in users                      |
+| `date`     | Display date and time                     |
+| `cal`      | Display calendar                          |
+| `clear`    | Clear terminal                            |
+| `history`  | Show previous commands                    |
+| `uptime`   | Show how long the system has been running |
+|
+| `sudo apt update`          | Update package lists        |
+| `sudo apt upgrade`         | Upgrade installed packages  |
+| `sudo apt install package` | Install a package           |
+| `sudo apt remove package`  | Remove a package            |
+| `sudo apt autoremove`      | Remove unnecessary packages |
+|
+| `ip a`            | Display network interfaces and IP addresses |
+| `ping google.com` | Test network connectivity                   | 
+| `ip route`        | Display routing table                       |
+| `hostname`        | Display computer name                       |
+| `curl`            | Transfer data from URLs                     |
+| `wget`            | Download files                              |
+| `ss -tuln`        | Display listening network ports             |
